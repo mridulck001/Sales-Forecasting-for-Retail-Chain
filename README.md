@@ -537,7 +537,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Contact
 
-**mridul**
+**mridulck001**
 
 - GitHub: [@mridul](https://github.com/mridul)
 - Project Link: [Sales Forecasting for a Retail Chain](https://github.com/mridul/Sales_Forecasting_for_a_Retail_Chain)
@@ -563,13 +563,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - 📖 [Project Summary](PROJECT_SUMMARY.md) - Complete overview
 - 📖 [Visual Guide](VISUAL_GUIDE.md) - UI/UX preview
 
-### Related Projects
 
-- [Retail Analytics Dashboard](https://github.com/example/retail-analytics)
-- [Sales Prediction API](https://github.com/example/sales-api)
-- [Time Series Forecasting](https://github.com/example/time-series)
-
----
 
 ## 🎯 Future Enhancements
 
