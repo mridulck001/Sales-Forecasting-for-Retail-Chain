@@ -529,18 +529,14 @@ Contributions are welcome! Here's how you can help:
 
 ---
 
-## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 👨‍💻 Contact
 
 **mridulck001**
 
 - GitHub: [@mridul](https://github.com/mridul)
-- Project Link: [Sales Forecasting for a Retail Chain](https://github.com/mridul/Sales_Forecasting_for_a_Retail_Chain)
+- Project Link: [Sales Forecasting for a Retail Chain](https://sales-forecasting-for-retail-chain.onrender.com/)
 
 ---
 
